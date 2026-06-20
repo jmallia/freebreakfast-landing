@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>freebreakfast.net — Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+
+    body {
+      background: #FFCE00;
+      color: #171309;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .page {
+      min-height: 100vh;
+      padding: 42px 56px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .topbar-status {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #171309;
+      flex-shrink: 0;
+    }
+
+    /* Center block */
+    .center {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 34px;
+      padding: 48px 0;
+    }
+
+    /* Fried egg */
+    .egg {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 9px 0 rgba(0, 0, 0, 0.08);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .yolk {
+      position: absolute;
+      inset: 28px;
+      border-radius: 50%;
+      background: #FF7A00;
+    }
+
+    /* Wordmark */
+    .wordmark {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-weight: 800;
+      font-size: clamp(42px, 13vw, 84px);
+      line-height: 0.9;
+      letter-spacing: -0.045em;
+    }
+
+    /* Headline */
+    h1 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-weight: 700;
+      font-size: clamp(24px, 7vw, 40px);
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      max-width: 20ch;
+      text-wrap: balance;
+    }
+
+    h1 .accent {
+      color: #FF7A00;
+    }
+
+    /* Subcopy */
+    .subcopy {
+      font-size: 20px;
+      line-height: 1.5;
+      color: #5A4F30;
+      max-width: 50ch;
+      text-wrap: pretty;
+    }
+
+    /* Email button */
+    .email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #171309;
+      color: #FFCE00;
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 18px 32px;
+      border-radius: 100px;
+      margin-top: 8px;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .email-btn:hover {
+      background: #FF7A00;
+      color: #171309;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(23, 19, 9, 0.6);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .page { padding: 24px; }
+      .subcopy { font-size: 17px; }
+      .email-btn { font-size: 14px; padding: 15px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="topbar">
+      <span>freebreakfast.net</span>
+      <span class="topbar-status">
+        <span class="status-dot"></span>
+        Coming soon
+      </span>
+    </div>
+
+    <div class="center">
+      <div class="egg">
+        <div class="yolk"></div>
+      </div>
+
+      <div class="wordmark">freebreakfast</div>
+
+      <h1>Apps you'll <span class="accent">actually</span> enjoy using.</h1>
+
+      <p class="subcopy">Elegant, oddly-specific software for oddly-specific needs. Made small, made well, served hot&thinsp;&mdash;&thinsp;no side of nonsense.</p>
+
+      <a href="mailto:jamie@freebreakfast.net" class="email-btn">
+        jamie@freebreakfast.net
+      </a>
+    </div>
+
+    <div class="footer">Small apps &middot; big appetite &middot; est. 2026</div>
+
+  </div>
+</body>
+</html>
